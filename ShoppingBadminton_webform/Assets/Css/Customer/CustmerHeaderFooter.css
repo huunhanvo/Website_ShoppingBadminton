@@ -1,0 +1,373 @@
+﻿a {
+    text-decoration: none;
+}
+/* Header Start */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #333;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+    /* Thêm hiệu ứng khi scroll */
+    header.scrolled {
+        box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        background: rgba(51, 51, 51, 0.98); /* Màu nền trong suốt nhẹ */
+    }
+
+/* Navigation Start */
+.nav-container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+}
+
+.nav-logo img {
+    height: 50px; /* Chỉnh chiều cao logo */
+}
+
+.nav-menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-menu li {
+    margin: 0 15px; /* Khoảng cách giữa các mục menu */
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.hvr-underline-from-center {
+    display: inline-block;
+    vertical-align: middle;
+    -webkit-transform: perspective(1px) translateZ(0);
+    transform: perspective(1px) translateZ(0);
+    box-shadow: 0 0 1px rgba(0,0,0,0);
+    position: relative;
+    overflow: hidden;
+}
+
+    .hvr-underline-from-center:before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        left: 51%;
+        right: 51%;
+        bottom: 0;
+        background: #2098D1;
+        height: 4px;
+        -webkit-transition-property: left, right;
+        transition-property: left, right;
+        -webkit-transition-duration: .3s;
+        transition-duration: .3s;
+        -webkit-transition-timing-function: ease-out;
+        transition-timing-function: ease-out;
+        border-radius: 10px;
+    }
+
+    .hvr-underline-from-center:active:before, .hvr-underline-from-center:focus:before, .hvr-underline-from-center:hover:before {
+        left: 0;
+        right: 0;
+    }
+/* Dropdown Menu */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1001;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+    .dropdown-content a:hover {
+        background-color: #e31837;
+        color: white;
+    }
+
+#logout {
+    color: #e31837;
+    font-weight: bold;
+}
+
+    #logout:hover {
+        color: white;
+    }
+/* Sub-menu styles */
+/* Style chính cho menu sản phẩm */
+/*========== Product Menu ==========*/
+.product-menu {
+    position: relative;
+}
+
+    .product-menu .sub-menu {
+        display: none;
+        position: absolute;
+        left: 0;
+        top: 100%;
+        width: 250px; /* Độ rộng tổng */
+        background: #fff;
+        border-top: 3px solid #e31837;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        padding: 20px;
+        z-index: 1000;
+    }
+
+    .product-menu:hover .sub-menu {
+        display: block;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+/* Các mục chính */
+.sub-menu-item {
+    flex: 1 1 200px;
+    position: relative;
+}
+
+    .sub-menu-item > a {
+        display: block;
+        padding: 8px 15px;
+        font-weight: 700;
+        color: #333 !important;
+        text-transform: uppercase; /*GIÚP LÀM CHỮ HOA*/
+        position: relative;
+        border-left: 3px solid transparent;
+        transition: all 0.3s;
+    }
+
+        /* Mũi tên > */
+        .sub-menu-item > a::after {
+            content: ">";
+            position: absolute;
+            right: 10px;
+            color: #666;
+            font-weight: 400;
+        }
+
+    /* Hiệu ứng hover mục chính */
+    .sub-menu-item:hover > a {
+        border-left-color: #e31837;
+        background: #f8f8f8;
+        color: #e31837 !important;
+    }
+
+/* Menu con cấp 2 */
+.sub-menu-children {
+    display: none;
+    position: absolute;
+    left: 100%;
+    top: -15px; /* Căn chỉnh vị trí */
+    min-width: 250px;
+    background: #fff;
+    padding: 15px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+    border-left: 2px solid #eee;
+    z-index: 1001;
+}
+
+.sub-menu-item:hover .sub-menu-children {
+    display: block;
+    animation: slideRight 0.3s ease;
+}
+
+/* Các item con */
+.sub-menu-children div {
+    padding: 4px 0;
+}
+
+.sub-menu-children a {
+    display: block;
+    padding: 8px 15px;
+    color: #444 !important;
+    border-bottom: 1px dotted #ddd;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+    .sub-menu-children a:hover {
+        color: #e31837 !important;
+        padding-left: 20px;
+        background: #f8f8f8;
+    }
+
+/* Animation */
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.mobile-menu-toggle, .nav-right-icons, .mobile-menu {
+    display: none;
+}
+/* Responsive */
+/* Mobile & Tablet Styles */
+@media (max-width: 768px) {
+    header {
+        position: fixed; /* Đổi thành fixed cho mobile */
+        width: 100%;
+        top: 0;
+        left: 0;
+    }
+
+    .mobile-menu {
+        top: 60px; /* Điều chỉnh vị trí menu mobile */
+    }
+    .mobile-menu-toggle, .nav-right-icons, .mobile-menu {
+        display: flex;
+    }
+
+    .nav-container {
+        justify-content: space-between;
+        padding: 10px 15px;
+        position: relative;
+    }
+
+    .mobile-menu-toggle {
+        display: block;
+        color: white;
+        font-size: 24px;
+    }
+
+    .nav-logo {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .nav-right-icons {
+        display: flex;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+
+    .nav-right-icons a {
+        color: white;
+        font-size: 20px;
+    }
+
+    /* Mobile Menu Dropdown */
+    .mobile-menu {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background: #333;
+        z-index: 1000;
+        padding: 15px;
+        width: 20%;
+    }
+
+        .mobile-menu.active {
+            display: block;
+        }
+
+        .mobile-menu ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .mobile-menu li {
+            border-bottom: 1px solid #444;
+        }
+
+        .mobile-menu a {
+            color: white;
+            padding: 12px 0;
+            display: block;
+            position: relative;
+        }
+
+        .mobile-menu .fa-chevron-down {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            transition: transform 0.3s;
+        }
+
+    .submenu,
+    .submenu-lv2 {
+        display: none;
+        padding-left: 15px;
+        background: #222;
+    }
+
+        .submenu.active,
+        .submenu-lv2.active {
+            display: block;
+        }
+
+    .has-submenu.active > .fa-chevron-down {
+        transform: translateY(-50%) rotate(180deg);
+    }
+
+    .submenu-lv2 {
+        display: none;
+        padding-left: 15px;
+        background: #333; /* Thêm màu nền cho rõ ràng */
+    }
+
+        .submenu-lv2.active {
+            display: block;
+        }
+
+    /* Thêm mũi tên cho submenu cấp 2 */
+    .submenu .has-submenu > a .fa-chevron-down {
+        right: 15px; /* Điều chỉnh vị trí */
+    }
+}
+/* Navigation End */
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* Footer Start */
+footer {
+    background: #282828;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+/* Footer End */

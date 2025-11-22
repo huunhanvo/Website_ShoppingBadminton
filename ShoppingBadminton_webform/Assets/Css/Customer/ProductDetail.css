@@ -1,0 +1,301 @@
+﻿.product-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    padding: 30px 0;
+}
+
+.product-header {
+    background: var(--primary-color);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+/* Gallery ảnh */
+.product-gallery {
+    position: relative;
+    margin: 30px 0;
+}
+
+.main-image {
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    background: #f8f9fa;
+}
+
+.thumbnail-list {
+    display: flex;
+    justify-content: center;
+    gap: 2px; /* Giảm khoảng cách xuống tối thiểu */
+    margin: 15px 0;
+    padding: 0;
+    list-style: none;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.thumbnail-item {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    margin: 0 -2px; /* Đè lên nhau 2px */
+}
+
+/* Phần mua hàng */
+.purchase-box {
+    background: var(--light-bg);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.price {
+    color: var(--accent-color);
+    font-size: 28px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.product-title {
+    font-size: 28px;
+    margin: 0;
+    color: white;
+}
+
+.benefits-section {
+    background: var(--light-bg);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.benefits-list {
+    list-style: none;
+    padding: 0;
+}
+
+    .benefits-list li {
+        padding: 10px 0;
+        border-bottom: 1px solid #ddd;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+        .benefits-list li:before {
+            content: "✓";
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+
+.review-section {
+    margin-top: 40px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.star {
+    transition: color 0.2s;
+}
+/* Sản phẩm tương tự */
+.similar-products {
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 2px solid var(--light-bg);
+}
+
+.product-card {
+    transition: transform 0.3s;
+    overflow: hidden;
+}
+
+    .product-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .product-card img {
+        height: 200px;
+        object-fit: contain;
+        margin-bottom: 15px;
+    }
+
+.star:hover {
+    color: #ffd700 !important;
+}
+
+.review-form {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.form-group {
+    display: grid;
+    gap: 5px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.rating-stars {
+    color: #ffd700;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.btn {
+    display: flex;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 16px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+    .btn:hover {
+        background: #2980b9;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+    }
+
+.similar-products {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product-price {
+    color: var(--accent-color);
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* ========== RESPONSIVE ========== */
+/* Tablet */
+@media (max-width: 1024px) {
+    .product-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .main-image {
+        height: 350px;
+    }
+
+    .purchase-box {
+        position: static;
+        margin-top: 30px;
+    }
+
+    .product-header {
+        padding: 15px;
+    }
+
+    .benefits-list li {
+        font-size: 14px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .product-container {
+        padding: 10px;
+    }
+
+    .main-image {
+        height: 250px;
+    }
+
+    .product-title {
+        font-size: 22px;
+    }
+
+    .thumbnail-item {
+        width: 50px;
+        height: 50px;
+    }
+
+    .benefits-section {
+        padding: 15px;
+    }
+
+    .color-option {
+        width: 25px;
+        height: 25px;
+    }
+
+    .similar-products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 20px 10px;
+    }
+
+    .product-card {
+        padding: 10px;
+    }
+
+        .product-card h3 {
+            font-size: 14px;
+            margin: 8px 0;
+        }
+
+    .product-price {
+        font-size: 14px;
+    }
+
+    .btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .main-image {
+        height: 200px;
+    }
+
+    .product-title {
+        font-size: 20px;
+    }
+
+    .thumbnail-list {
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+
+    .similar-products {
+        grid-template-columns: 1fr;
+    }
+}

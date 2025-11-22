@@ -1,0 +1,216 @@
+﻿/* Product Page */
+.product-page {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+/* Filter Section */
+.product-filters {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* ===== CONTAINER SẢN PHẨM ===== */
+.product-item {
+    background: white; /* Nền trắng */
+    margin: 10px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px; /* Bo góc 8px */
+    overflow: hidden; /* Ẩn phần nội dung vượt khung */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Đổ bóng nhẹ */
+    position: relative; /* Thiết lập vị trí tương đối */
+    transition: transform 0.3s ease; /* Hiệu ứng di chuột mượt */
+    height: auto;
+}
+
+    /* Hiệu ứng khi hover vào sản phẩm */
+    .product-item:hover {
+        transform: translateY(-3px); /* Di chuyển lên 3px */
+    }
+
+/* ===== PHẦN HÌNH ẢNH ===== */
+.product-image {
+    position: relative; /* Vị trí tương đối */
+    height: 250px; /* Chiều cao cố định 250px */
+    overflow: hidden; /* Ẩn phần ảnh vượt khung */
+    background: #f8f8f8; /* Nền màu xám nhạt */
+}
+
+    /* Style cho ảnh sản phẩm */
+    .product-image img {
+        width: 100%; /* Chiều rộng đầy đủ */
+        height: 100%; /* Chiều cao đầy đủ */
+        object-fit: contain; /* Hiển thị ảnh không bị méo */
+        padding: 0px; /* Thêm khoảng đệm xung quanh ảnh */
+    }
+
+/* ===== NHÃN GIẢM GIÁ ===== */
+.product-badge {
+    position: absolute; /* Vị trí tuyệt đối */
+    top: 10px; /* Cách top 10px */
+    left: 10px; /* Cách trái 10px */
+    background: #e31837; /* Màu nền đỏ */
+    color: white; /* Chữ trắng */
+    padding: 4px 10px; /* Đệm trên-dưới 4px, trái-phải 10px */
+    border-radius: 4px; /* Bo góc 4px */
+    font-size: 12px; /* Cỡ chữ 12px */
+    font-weight: 700; /* Độ đậm chữ */
+    z-index: 2; /* Đảm bảo hiển thị trên cùng */
+}
+
+/* ===== THÔNG TIN SẢN PHẨM ===== */
+.product-info {
+    padding: 15px; /* Đệm 15px xung quanh */
+    text-align: left;
+}
+
+/* ===== ĐÁNH GIÁ SAO ===== */
+.reviews {
+    color: #ffd700; /* Màu vàng cho sao */
+    margin-bottom: 8px; /* Khoảng cách dưới 8px */
+    font-size: 14px; /* Cỡ chữ 14px */
+}
+
+    /* Style cho từng ngôi sao */
+    .reviews .fa-star {
+        margin-right: 2px; /* Khoảng cách giữa các sao */
+    }
+
+/* ===== TIÊU ĐỀ SẢN PHẨM ===== */
+.product-title {
+    font-size: 15px; /* Cỡ chữ 15px */
+    line-height: 1.4; /* Chiều cao dòng 1.4 lần */
+    color: #333; /* Màu chữ xám đậm */
+    margin: 0 0 10px; /* Lề dưới 10px */
+    height: 40px; /* Giới hạn chiều cao */
+    overflow: hidden; /* Ẩn nội dung vượt quá */
+    display: -webkit-box; /* Hiển thị dạng box */
+    -webkit-line-clamp: 2; /* Giới hạn 2 dòng */
+    -webkit-box-orient: vertical; /* Xếp theo chiều dọc */
+}
+
+/* ===== GIÁ SẢN PHẨM ===== */
+.product-price {
+    display: flex; /* Sử dụng flexbox */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    gap: 10px; /* Khoảng cách giữa các phần tử */
+}
+
+/* Giá hiện tại */
+.price {
+    color: #e31837; /* Màu đỏ */
+    font-size: 16px; /* Cỡ chữ 16px */
+    font-weight: 700; /* Đậm */
+}
+
+/* Giá gốc (đã giảm) */
+.discount {
+    color: #999; /* Màu xám nhạt */
+    font-size: 13px; /* Cỡ chữ nhỏ hơn */
+    text-decoration: line-through; /* Gạch ngang chữ */
+}
+
+/* ========== RESPONSIVE ========== */
+/* Tablet */
+@media (max-width: 1024px) {
+    .product-page {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-filters {
+        position: fixed;
+        left: -300px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 280px;
+        z-index: 1000;
+        transition: all 0.3s ease;
+        border-radius: 0 8px 8px 0;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    }
+
+        .product-filters.active {
+            left: 0;
+        }
+
+    .filter-toggle {
+        display: block !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-item {
+        margin: 5px;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .product-title {
+        font-size: 14px;
+        height: 38px;
+    }
+}
+
+/* Filter Toggle Button */
+.filter-toggle {
+    display: none;
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background: #e31837;
+    border-radius: 50%;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 1001;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+
+/* Close Button */
+.filter-close {
+    display: none;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+    .filter-close {
+        display: block;
+    }
+}

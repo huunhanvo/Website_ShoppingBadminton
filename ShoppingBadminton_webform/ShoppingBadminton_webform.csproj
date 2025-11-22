@@ -1,0 +1,507 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ShoppingBadminton_webform</RootNamespace>
+    <AssemblyName>ShoppingBadminton_webform</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44379</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=4.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.4.1.0\lib\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.2.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ScriptManager.MSAjax">
+      <HintPath>..\packages\Microsoft.AspNet.ScriptManager.MSAjax.5.0.0\lib\net45\Microsoft.ScriptManager.MSAjax.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ScriptManager.WebForms">
+      <HintPath>..\packages\Microsoft.AspNet.ScriptManager.WebForms.5.0.0\lib\net45\Microsoft.ScriptManager.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Web.Optimization.WebForms">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.WebForms.1.1.3\lib\net45\Microsoft.AspNet.Web.Optimization.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.FriendlyUrls">
+      <HintPath>..\packages\Microsoft.AspNet.FriendlyUrls.Core.1.0.2\lib\net45\Microsoft.AspNet.FriendlyUrls.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Client.5.2.9\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Core.5.2.9\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.WebHost.5.2.9\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\Css\Customer\Account.css" />
+    <Content Include="Assets\Css\Customer\Cart.css" />
+    <Content Include="Assets\Css\Customer\Contact.css" />
+    <Content Include="Assets\Css\Customer\CustmerHeaderFooter.css" />
+    <Content Include="Assets\Css\Customer\EditProfile.css" />
+    <Content Include="Assets\Css\Customer\Home.css" />
+    <Content Include="Assets\Css\Customer\News.css" />
+    <Content Include="Assets\Css\Customer\NewsDetail.css" />
+    <Content Include="Assets\Css\Customer\ProductDetail.css" />
+    <Content Include="Assets\Css\Customer\Products.css" />
+    <Content Include="Assets\Css\Customer\Profile.css" />
+    <Content Include="Assets\Images\Banners\1.jpg" />
+    <Content Include="Assets\Images\Banners\2.jpg" />
+    <Content Include="Assets\Images\Banners\3.jpg" />
+    <Content Include="Assets\Images\News\news1.jpg" />
+    <Content Include="Assets\Images\News\news10.jpg" />
+    <Content Include="Assets\Images\News\news3.jpg" />
+    <Content Include="Assets\Images\News\news4.jpg" />
+    <Content Include="Assets\Images\News\news5.jpg" />
+    <Content Include="Assets\Images\News\news6.jpg" />
+    <Content Include="Assets\Images\News\news7.jpg" />
+    <Content Include="Assets\Images\News\news8.jpg" />
+    <Content Include="Assets\Images\News\news9.jpg" />
+    <Content Include="Assets\Images\Products\Ao\ao-cau-long-yonex-tpm2895-blue-tint-chinh-hang-0.jpg" />
+    <Content Include="Assets\Images\Products\Balo\balo-cau-long-victor-br365-xanh-duong-0.jpg" />
+    <Content Include="Assets\Images\Products\Balo\tui-cau-long-lining-abjm122-3-chinh-hang-0.jpg" />
+    <Content Include="Assets\Images\Products\Balo\tui-cau-long-lining-abjm122-3-chinh-hang-1.jpg" />
+    <Content Include="Assets\Images\Products\Balo\tui-cau-long-lining-abjm122-3-chinh-hang-2.jpg" />
+    <Content Include="Assets\Images\Products\Balo\tui-cau-long-lining-abjm122-3-chinh-hang-3.jpg" />
+    <Content Include="Assets\Images\Products\Giay\giay-cau-long-lining-ayzu017-1-trang-tim-chinh-hang-0.jpg" />
+    <Content Include="Assets\Images\Products\Giay\giay-cau-long-lining-ayzu017-1-trang-tim-chinh-hang-1.jpg" />
+    <Content Include="Assets\Images\Products\Giay\giay-cau-long-lining-ayzu017-1-trang-tim-chinh-hang-2.jpg" />
+    <Content Include="Assets\Images\Products\Giay\giay-cau-long-lining-ayzu017-1-trang-tim-chinh-hang-3.jpg" />
+    <Content Include="Assets\Images\Products\Giay\giay-cau-long-victor-p8500td-xanh-chinh-hang-0.jpg" />
+    <Content Include="Assets\Images\Products\Giay\giay-cau-long-victor-p8500td-xanh-chinh-hang-1.jpg" />
+    <Content Include="Assets\Images\Products\Giay\giay-cau-long-victor-p8500td-xanh-chinh-hang-2.jpg" />
+    <Content Include="Assets\Images\Products\Giay\giay-cau-long-victor-p8500td-xanh-chinh-hang-3.jpg" />
+    <Content Include="Assets\Images\Products\Phukien\bang-do-cau-long-yonex-dr125-chinh-hang-0.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-victor-thruster-f-claw-chinh-hang-0.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-victor-thruster-f-claw-chinh-hang-1.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-victor-thruster-f-claw-chinh-hang-2.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-victor-thruster-f-claw-chinh-hang-3.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-victor-tk-220h-ii-2023-chinh-hang-1.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-victor-tk-220h-ii-2023-chinh-hang-3.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-victor-tk-220h-ii-chinh-hang-0.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-victor-tk-220h-ii-chinh-hang-2.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-yonex-nanoflare-800-play-chinh-hang-1.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-yonex-nanoflare-800-play-chinh-hang-2.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-yonex-nanoflare-800-play-chinh-hang-3.jpg" />
+    <Content Include="Assets\Images\Products\Vot\vot-cau-long-yonex-nanoflare-800-play-chinh-hang_0.jpg" />
+    <Content Include="Assets\Images\SaleOff\1.jpg" />
+    <Content Include="Assets\Images\SaleOff\2.jpg" />
+    <Content Include="Assets\Images\SaleOff\3.jpg" />
+    <Content Include="Assets\Images\Slide\s1.jpg" />
+    <Content Include="Assets\Images\Slide\s2.jpg" />
+    <Content Include="Assets\Images\Slide\s3.jpg" />
+    <Content Include="Assets\Images\Slide\s4.jpg" />
+    <Content Include="Assets\Js\Customer\ClickOutSideClose.js" />
+    <Content Include="Assets\Js\Customer\DragScroll.js" />
+    <Content Include="Assets\Js\Customer\FilterProductsNew.js" />
+    <Content Include="Assets\Js\Customer\FilterToggle.js" />
+    <Content Include="Assets\Js\Customer\ImageChanger.js" />
+    <Content Include="Assets\Js\Customer\MobileMenu.js" />
+    <Content Include="Assets\Js\Customer\NewsCarousel.js" />
+    <Content Include="Assets\Js\Customer\NewsCategoryHandler.js" />
+    <Content Include="Assets\Js\Customer\ProductCarousel.js" />
+    <Content Include="Assets\Js\Customer\ResponsiveSidebar.js" />
+    <Content Include="Assets\Js\Customer\Slide.js" />
+    <Content Include="Assets\Js\Customer\ZoomImage.js" />
+    <Content Include="Pages\Admin\AdminLogin.aspx" />
+    <Content Include="Pages\Admin\Dashboard.aspx" />
+    <Content Include="Pages\Admin\EditBanner.aspx" />
+    <Content Include="Pages\Admin\EditCustomer.aspx" />
+    <Content Include="Pages\Admin\EditNews.aspx" />
+    <Content Include="Pages\Admin\EditProduct.aspx" />
+    <Content Include="Pages\Admin\ManageBanners.aspx" />
+    <Content Include="Pages\Admin\ManageCustomers.aspx" />
+    <Content Include="Pages\Admin\ManageNews.aspx" />
+    <Content Include="Pages\Admin\ManageOrders.aspx" />
+    <Content Include="Pages\Admin\ManageProducts.aspx" />
+    <Content Include="Pages\Admin\ManageRoles.aspx" />
+    <Content Include="Pages\Admin\OrderDetail.aspx" />
+    <Content Include="Pages\Admin\Settings.aspx" />
+    <Content Include="Pages\Customer\Account.aspx" />
+    <Content Include="Pages\Customer\Cart.aspx" />
+    <Content Include="Pages\Customer\Contact.aspx" />
+    <Content Include="Pages\Customer\EditProfile.aspx" />
+    <Content Include="Pages\Customer\Home.aspx" />
+    <Content Include="Pages\Customer\News.aspx" />
+    <Content Include="Pages\Customer\NewsDetail.aspx" />
+    <Content Include="Pages\Customer\ProductDetail.aspx" />
+    <Content Include="Pages\Customer\Products.aspx" />
+    <Content Include="Pages\Customer\Profile.aspx" />
+    <Content Include="Testcode.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class\Customer\Brand.cs" />
+    <Compile Include="Class\Customer\CartItem.cs" />
+    <Compile Include="Class\Customer\Category.cs" />
+    <Compile Include="Class\Customer\Color.cs" />
+    <Compile Include="Class\Customer\Contact.cs" />
+    <Compile Include="Class\Customer\Coupon.cs" />
+    <Compile Include="Class\Customer\CouponUsage.cs" />
+    <Compile Include="Class\Customer\News.cs" />
+    <Compile Include="Class\Customer\Order.cs" />
+    <Compile Include="Class\Customer\OrderItem.cs" />
+    <Compile Include="Class\Customer\Product.cs" />
+    <Compile Include="Class\Customer\ProductImage.cs" />
+    <Compile Include="Class\Customer\ProductsAll.cs" />
+    <Compile Include="Class\Customer\ProductSpec.cs" />
+    <Compile Include="Class\Customer\ProductVariant.cs" />
+    <Compile Include="Class\Customer\Review.cs" />
+    <Compile Include="Class\Customer\Size.cs" />
+    <Compile Include="Class\Customer\Statistic.cs" />
+    <Compile Include="Class\Customer\User.cs" />
+    <Compile Include="Class\Customer\UserAddress.cs" />
+    <Compile Include="Class\Customer\Wishlist.cs" />
+    <Compile Include="MasterPages\Admin.Master.cs">
+      <DependentUpon>Admin.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterPages\Admin.Master.designer.cs">
+      <DependentUpon>Admin.Master</DependentUpon>
+    </Compile>
+    <Compile Include="MasterPages\Customer.Master.cs">
+      <DependentUpon>Customer.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterPages\Customer.Master.designer.cs">
+      <DependentUpon>Customer.Master</DependentUpon>
+    </Compile>
+    <Compile Include="MyDataBaseShoppingBadminton.cs">
+      <DependentUpon>MyDataBaseShoppingBadminton.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="MyDataBaseShoppingBadminton.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MyDataBaseShoppingBadminton.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\AdminLogin.aspx.cs">
+      <DependentUpon>AdminLogin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\AdminLogin.aspx.designer.cs">
+      <DependentUpon>AdminLogin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\Dashboard.aspx.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\Dashboard.aspx.designer.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\EditBanner.aspx.cs">
+      <DependentUpon>EditBanner.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\EditBanner.aspx.designer.cs">
+      <DependentUpon>EditBanner.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\EditCustomer.aspx.cs">
+      <DependentUpon>EditCustomer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\EditCustomer.aspx.designer.cs">
+      <DependentUpon>EditCustomer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\EditNews.aspx.cs">
+      <DependentUpon>EditNews.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\EditNews.aspx.designer.cs">
+      <DependentUpon>EditNews.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\EditProduct.aspx.cs">
+      <DependentUpon>EditProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\EditProduct.aspx.designer.cs">
+      <DependentUpon>EditProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageBanners.aspx.cs">
+      <DependentUpon>ManageBanners.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageBanners.aspx.designer.cs">
+      <DependentUpon>ManageBanners.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageCustomers.aspx.cs">
+      <DependentUpon>ManageCustomers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageCustomers.aspx.designer.cs">
+      <DependentUpon>ManageCustomers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageNews.aspx.cs">
+      <DependentUpon>ManageNews.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageNews.aspx.designer.cs">
+      <DependentUpon>ManageNews.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageOrders.aspx.cs">
+      <DependentUpon>ManageOrders.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageOrders.aspx.designer.cs">
+      <DependentUpon>ManageOrders.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageProducts.aspx.cs">
+      <DependentUpon>ManageProducts.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageProducts.aspx.designer.cs">
+      <DependentUpon>ManageProducts.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageRoles.aspx.cs">
+      <DependentUpon>ManageRoles.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\ManageRoles.aspx.designer.cs">
+      <DependentUpon>ManageRoles.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\OrderDetail.aspx.cs">
+      <DependentUpon>OrderDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\OrderDetail.aspx.designer.cs">
+      <DependentUpon>OrderDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Admin\Settings.aspx.cs">
+      <DependentUpon>Settings.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Admin\Settings.aspx.designer.cs">
+      <DependentUpon>Settings.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\Account.aspx.cs">
+      <DependentUpon>Account.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\Account.aspx.designer.cs">
+      <DependentUpon>Account.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\Cart.aspx.cs">
+      <DependentUpon>Cart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\Cart.aspx.designer.cs">
+      <DependentUpon>Cart.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\EditProfile.aspx.cs">
+      <DependentUpon>EditProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\EditProfile.aspx.designer.cs">
+      <DependentUpon>EditProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\News.aspx.cs">
+      <DependentUpon>News.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\News.aspx.designer.cs">
+      <DependentUpon>News.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\NewsDetail.aspx.cs">
+      <DependentUpon>NewsDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\NewsDetail.aspx.designer.cs">
+      <DependentUpon>NewsDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\ProductDetail.aspx.cs">
+      <DependentUpon>ProductDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\ProductDetail.aspx.designer.cs">
+      <DependentUpon>ProductDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\Products.aspx.cs">
+      <DependentUpon>Products.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\Products.aspx.designer.cs">
+      <DependentUpon>Products.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Customer\Profile.aspx.cs">
+      <DependentUpon>Profile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Customer\Profile.aspx.designer.cs">
+      <DependentUpon>Profile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Testcode.aspx.cs">
+      <DependentUpon>Testcode.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Testcode.aspx.designer.cs">
+      <DependentUpon>Testcode.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Assets\Images\Logo\" />
+    <Folder Include="Assets\mmmm\Banners\" />
+    <Folder Include="Assets\mmmm\Logo\" />
+    <Folder Include="Assets\mmmm\News\" />
+    <Folder Include="Assets\mmmm\Products\Balo\" />
+    <Folder Include="Assets\mmmm\Products\Giay\" />
+    <Folder Include="Assets\mmmm\Products\Phukien\" />
+    <Folder Include="Assets\mmmm\Products\Vot\" />
+    <Folder Include="Assets\mmmm\SaleOff\" />
+    <Folder Include="Assets\mmmm\Slide\" />
+    <Folder Include="Controls\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MasterPages\Admin.Master" />
+    <Content Include="MasterPages\Customer.Master" />
+    <Content Include="MyDataBaseShoppingBadminton.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>MyDataBaseShoppingBadminton.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="MyDataBaseShoppingBadminton.dbml.layout">
+      <DependentUpon>MyDataBaseShoppingBadminton.dbml</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>53554</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44379/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.4.1.0\build\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.4.1.0\build\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.4.1.0\build\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.4.1.0\build\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

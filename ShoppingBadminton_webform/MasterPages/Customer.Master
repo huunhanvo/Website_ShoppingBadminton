@@ -1,0 +1,115 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Customer.master.cs" Inherits="ShoppingBadminton_webform.MasterPages.Customer" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="~/Assets/Css/Customer/CustmerHeaderFooter.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header>
+            <!-- Navigation Start -->
+            <nav>
+                <div class="nav-container">
+                    <!-- Mobile Menu Toggle -->
+                    <div class="mobile-menu-toggle">
+                        <i class="fa fa-bars" aria-hidden="true"></i>
+                    </div>
+                    <!-- logo -->
+                    <div class="nav-logo">
+                        <a href="#" title="Logo">
+                            <img src="../Artboard 1.png" alt="Logo" class="img-responsive">
+                        </a>
+                    </div>
+                    <!-- Right Icons (Cart + User) -->
+                    <div class="nav-right-icons">
+                        <a href="../6_Cart/Cart.html" class="hvr-underline-from-center">
+                            <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                        </a>
+                        <a href="../9_Login/Login.html" class="hvr-underline-from-center">
+                            <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <!-- Main Menu -->
+                    <div class="nav-menu">
+                        <ul>
+                            <li><a class="hvr-underline-from-center" href="<%="Home.aspx" %>"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+                            <li class="product-menu">
+                                <a class="hvr-underline-from-center" href="<%="Products.aspx" %>">Products</a>
+                                <div class="sub-menu">
+                                    <% for (int i = 0; i < listCategories.Count; i++)
+                                        { %>
+                                    <div class="sub-menu-item">
+                                        <a href="#"><%= listCategories[i].name %></a>
+                                        <div class="sub-menu-children">
+                                            <% for (int j = 0; j < listBrand.Count; j++)
+                                                { %>
+                                            <div><a href="#"><%=listCategories[i].name + " " + listBrand[j].name %></a></div>
+                                            <%} %>
+                                        </div>
+                                    </div>
+                                    <% } %>
+                                </div>
+                            </li>
+                            <li><a class="hvr-underline-from-center" href="<%="Contact.aspx" %>">Contact</a></li>
+                            <li><a class="hvr-underline-from-center" href="<%="News.aspx" %>">News</a></li>
+                            <li><a class="hvr-underline-from-center" href="<%="Cart.aspx" %>"><i class="fa fa-shopping-cart" aria-hidden="true"></i></a></li>
+                            <li class="dropdown">
+                                <a class="hvr-underline-from-center" href="<%="Account.aspx" %>">
+                                    <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+                                </a>
+                                <div class="dropdown-content">
+                                    <a href="../9_Login/Login.html">Đăng nhập/Đăng ký</a>
+                                    <a href="../7_Profile/Profile.html">Profile</a>
+                                    <a href="#" id="logout">Thoát</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </nav>
+            <!-- Navigation End -->
+            <!-- Mobile Menu Dropdown -->
+            <div class="mobile-menu">
+                <ul>
+                    <li><a href="../1_Homepage/Homepage.html"><i class="fa fa-home"></i>Home</a></li>
+                    <li class="has-submenu">
+                        <a href="#">Products <i class="fa fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li class="has-submenu">
+                                <%for (int i = 0; i < listCategories.Count; i++)
+                                    { %>
+                                <a href="#"><%=listCategories[i].name %><i class="fa fa-chevron-down"></i></a>
+                                <ul class="submenu-lv2">
+                                    <%for (int j = 0; j < listBrand.Count; j++)
+                                        { %>
+                                    <li><a href="#"><%=listCategories[i].name + " " + listBrand[j].name %></a></li>
+                                    <%} %>
+                                </ul>
+                                <%} %>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="../3_Contact/Contact.html">Contact</a></li>
+                    <li><a href="../5_News/News.html">News</a></li>
+                </ul>
+            </div>
+        </header>
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <footer>
+        </footer>
+        <script src="~/Assets/Js/Customer/MobileMenu.js"></script>
+    </form>
+</body>
+</html>

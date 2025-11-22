@@ -1,0 +1,80 @@
+﻿.edit-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.section-title {
+    color: #6d44b8;
+    border-bottom: 2px solid #573b8a;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #b8b8b8;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 5px;
+    color: #333;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+    input:read-only {
+        background: rgba(255, 255, 255, 0.7);
+        cursor: not-allowed;
+    }
+
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+.required::after {
+    content: "*";
+    color: #ff4757;
+    margin-left: 3px;
+}
+
+button {
+    background: #573b8a;
+    color: white;
+    padding: 12px 30px;
+    border: 2px solid #4CAF50;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+    width: 100%;
+    margin-top: 20px;
+}
+
+    button:hover {
+        background: #6d44b8;
+        transform: translateY(-2px);
+    }
+
+.password-section {
+    margin-top: 40px;
+}

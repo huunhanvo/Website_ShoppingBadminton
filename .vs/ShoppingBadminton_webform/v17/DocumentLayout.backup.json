@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\ShoppingBadminton_webform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|D:\\Project\\ShoppingBadminton_webform\\shoppingbadminton_webform\\pages\\customer\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|solutionrelative:shoppingbadminton_webform\\pages\\customer\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|d:\\project\\shoppingbadminton_webform\\shoppingbadminton_webform\\pages\\customer\\contact.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|solutionrelative:shoppingbadminton_webform\\pages\\customer\\contact.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|D:\\Project\\ShoppingBadminton_webform\\shoppingbadminton_webform\\pages\\customer\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|solutionrelative:shoppingbadminton_webform\\pages\\customer\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|D:\\Project\\ShoppingBadminton_webform\\shoppingbadminton_webform\\mydatabaseshoppingbadminton.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|solutionrelative:shoppingbadminton_webform\\mydatabaseshoppingbadminton.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|D:\\Project\\ShoppingBadminton_webform\\shoppingbadminton_webform\\masterpages\\customer.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|solutionrelative:shoppingbadminton_webform\\masterpages\\customer.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|D:\\Project\\ShoppingBadminton_webform\\shoppingbadminton_webform\\masterpages\\customer.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|solutionrelative:shoppingbadminton_webform\\masterpages\\customer.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|D:\\Project\\ShoppingBadminton_webform\\shoppingbadminton_webform\\pages\\customer\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|solutionrelative:shoppingbadminton_webform\\pages\\customer\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|D:\\Project\\ShoppingBadminton_webform\\shoppingbadminton_webform\\assets\\css\\customer\\contact.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6481CA08-2160-42B2-A9E2-DE4CF9055C2B}|ShoppingBadminton_webform\\ShoppingBadminton_webform.csproj|solutionrelative:shoppingbadminton_webform\\assets\\css\\customer\\contact.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyDataBaseShoppingBadminton.dbml",
+              "DocumentMoniker": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\MyDataBaseShoppingBadminton.dbml",
+              "RelativeDocumentMoniker": "ShoppingBadminton_webform\\MyDataBaseShoppingBadminton.dbml",
+              "ToolTip": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\MyDataBaseShoppingBadminton.dbml",
+              "RelativeToolTip": "ShoppingBadminton_webform\\MyDataBaseShoppingBadminton.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-04-19T02:29:34.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customer.Master",
+              "DocumentMoniker": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\MasterPages\\Customer.Master",
+              "RelativeDocumentMoniker": "ShoppingBadminton_webform\\MasterPages\\Customer.Master",
+              "ToolTip": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\MasterPages\\Customer.Master",
+              "RelativeToolTip": "ShoppingBadminton_webform\\MasterPages\\Customer.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-07T17:56:05.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contact.aspx.cs",
+              "DocumentMoniker": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Pages\\Customer\\Contact.aspx.cs",
+              "RelativeDocumentMoniker": "ShoppingBadminton_webform\\Pages\\Customer\\Contact.aspx.cs",
+              "ToolTip": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Pages\\Customer\\Contact.aspx.cs",
+              "RelativeToolTip": "ShoppingBadminton_webform\\Pages\\Customer\\Contact.aspx.cs",
+              "ViewState": "AgIAAAwAAACAZmZmZuYbwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T17:57:09.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Pages\\Customer\\Contact.aspx",
+              "RelativeDocumentMoniker": "ShoppingBadminton_webform\\Pages\\Customer\\Contact.aspx",
+              "ToolTip": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Pages\\Customer\\Contact.aspx",
+              "RelativeToolTip": "ShoppingBadminton_webform\\Pages\\Customer\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-07T17:54:04.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Pages\\Customer\\Home.aspx",
+              "RelativeDocumentMoniker": "ShoppingBadminton_webform\\Pages\\Customer\\Home.aspx",
+              "ToolTip": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Pages\\Customer\\Home.aspx",
+              "RelativeToolTip": "ShoppingBadminton_webform\\Pages\\Customer\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-07T08:53:02.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contact.css",
+              "DocumentMoniker": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Assets\\Css\\Customer\\Contact.css",
+              "RelativeDocumentMoniker": "ShoppingBadminton_webform\\Assets\\Css\\Customer\\Contact.css",
+              "ToolTip": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Assets\\Css\\Customer\\Contact.css",
+              "RelativeToolTip": "ShoppingBadminton_webform\\Assets\\Css\\Customer\\Contact.css",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAqwK8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-07T17:55:26.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.aspx.cs",
+              "DocumentMoniker": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Pages\\Customer\\Home.aspx.cs",
+              "RelativeDocumentMoniker": "ShoppingBadminton_webform\\Pages\\Customer\\Home.aspx.cs",
+              "ToolTip": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\Pages\\Customer\\Home.aspx.cs",
+              "RelativeToolTip": "ShoppingBadminton_webform\\Pages\\Customer\\Home.aspx.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T18:10:19.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.Master.cs",
+              "DocumentMoniker": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\MasterPages\\Customer.Master.cs",
+              "RelativeDocumentMoniker": "ShoppingBadminton_webform\\MasterPages\\Customer.Master.cs",
+              "ToolTip": "D:\\Project\\ShoppingBadminton_webform\\ShoppingBadminton_webform\\MasterPages\\Customer.Master.cs",
+              "RelativeToolTip": "ShoppingBadminton_webform\\MasterPages\\Customer.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T18:41:32.086Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
